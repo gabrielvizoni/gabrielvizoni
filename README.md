@@ -4,7 +4,7 @@
   
   <br/>
   
-  <img src="https://raw.githubusercontent.com/gabrielvizoni/gabrielvizoni/main/assets/subtitle.svg" alt="Aspiring Full Stack Developer" width="620" />
+  <img src="https://raw.githubusercontent.com/gabrielvizoni/gabrielvizoni/main/assets/subtitle.svg" alt="Full Stack Dev" width="620" />
   
   <br/>
   
