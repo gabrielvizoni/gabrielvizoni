@@ -21,7 +21,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Maring%C3%A1%20--%20PR-100b1d?style=for-the-badge&logo=googlemaps&logoColor=d8b4fe" alt="Maringá - PR" />
-<img src="https://api.visitor.plantree.me/visitor-badge/pv?namespace=gabrielvizoni&key=profile&style=for-the-badge&label=VISITS&labelColor=100b1d&color=100b1d" alt="Visits" />
+<img src="https://komarev.com/ghpvc/?username=gabrielvizoni&style=for-the-badge&color=100b1d&label=VISITS" alt="Visits" />
 </div>
 
 ---
