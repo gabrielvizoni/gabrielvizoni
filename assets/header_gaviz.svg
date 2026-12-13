@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="GaviZ, Dev Full-Stack">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080710"/><stop offset=".55" stop-color="#100b1d"/><stop offset="1" stop-color="#080914"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#812cff" stop-opacity=".25"/><stop offset="1" stop-color="#812cff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5c7ff"/><stop offset=".48" stop-color="#a855f7"/><stop offset="1" stop-color="#5b21b6"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="20"/></filter>
+ <clipPath id="clip"><rect width="1200" height="340" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="340" fill="url(#bg)"/>
+ <ellipse cx="930" cy="170" rx="280" ry="230" fill="url(#glow)" filter="url(#soft)"/>
+ <!-- restrained lotus line art -->
+ <g transform="translate(935 172)" fill="none" stroke="url(#petal)" stroke-width="2.1" stroke-linecap="round" opacity=".60">
+  <path d="M0 78 C-18 37 -20 -8 0 -72 C20 -8 18 37 0 78Z"/>
+  <path d="M-8 76 C-56 42 -88 1 -91 -43 C-50 -31 -17 8 -8 76Z"/>
+  <path d="M8 76 C56 42 88 1 91 -43 C50 -31 17 8 8 76Z"/>
+  <path d="M-12 77 C-83 66 -126 35 -143 -5 C-89 -9 -39 21 -12 77Z"/>
+  <path d="M12 77 C83 66 126 35 143 -5 C89 -9 39 21 12 77Z"/>
+  <path d="M-150 83 Q0 111 150 83" opacity=".55"/>
+  <path d="M-108 96 Q0 116 108 96" opacity=".35"/>
+ </g>
+ <g fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+  <text x="520" y="166" font-size="82" font-weight="650" letter-spacing="3">GaviZ</text>
+  <text x="520" y="211" font-size="20" font-weight="500" letter-spacing="5" fill="#cbb7e8">DEV FULL-STACK</text>
+ </g>
+ <path d="M350 245 H690" stroke="#a855f7" stroke-opacity=".45" stroke-width="1"/>
+ <rect x=".5" y=".5" width="1199" height="339" rx="17.5" fill="none" stroke="#c4a1ff" stroke-opacity=".16"/>
+</g></svg>

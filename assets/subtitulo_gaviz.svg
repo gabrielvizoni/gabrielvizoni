@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" role="img" aria-label="Tecnologias, projetos simples e programação por diversão">
+<defs>
+ <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#090812"/><stop offset=".5" stop-color="#120d20"/><stop offset="1" stop-color="#090812"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6d28d9" stop-opacity="0"/><stop offset=".5" stop-color="#c084fc" stop-opacity=".7"/><stop offset="1" stop-color="#6d28d9" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="112" rx="12" fill="url(#bg2)"/>
+<path d="M90 16 H1110" stroke="url(#line)"/>
+<g text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="600" y="43" fill="#e8ddf5" font-size="16" font-weight="550" letter-spacing=".35">Next.js  ·  React  ·  Node.js  ·  JavaScript  ·  Python  ·  SQLite  ·  Express  ·  Flask  ·  React Bits  ·  Refero UI/UX</text>
+ <text x="600" y="76" fill="#c084fc" font-size="18" font-weight="550" letter-spacing="1.2">Simple projects</text>
+ <text x="600" y="98" fill="#a99bbd" font-size="13" letter-spacing="1.5">Coding for fun</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="111" rx="11.5" fill="none" stroke="#c4a1ff" stroke-opacity=".12"/>
+</svg>
